@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "published_at": "2026-12-17T00:41:43.810984+00:00",
+  "published_at": "2026-12-17T05:59:14.035522+00:00",
   "catalog": {
     "schema_version": 1,
     "generation": "64793f9baa9648d4b65065602a5b98ed",
@@ -37508,44 +37508,26 @@
       }
     },
     "collection": {
-      "status": "partial",
+      "status": "retained_previous",
       "catalog_generation": "64793f9baa9648d4b65065602a5b98ed",
-      "started_at": "2026-12-17T00:12:45.486679+00:00",
-      "completed_at": "2026-12-17T00:18:08.612468+00:00",
+      "started_at": "2026-12-17T05:59:07.524202+00:00",
+      "completed_at": "2026-12-17T05:59:12.736629+00:00",
       "budget_exhausted": false,
       "failures": [
         {
-          "kind": "pool",
-          "id": "3236",
-          "reason": "parse_error"
+          "kind": "source",
+          "source": "upcoming",
+          "id": "upcoming",
+          "reason": "http_error"
         },
         {
-          "kind": "pool",
-          "id": "3258",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3178",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3181",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3180",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3176",
-          "reason": "parse_error"
+          "kind": "source",
+          "source": "results:1",
+          "id": "results:1",
+          "reason": "http_error"
         }
       ],
-      "next_retry_at": "2026-12-17T00:33:08.612468+00:00"
+      "next_retry_at": "2026-12-17T06:14:12.736629+00:00"
     }
   },
   "analysis": {
@@ -456346,86 +456328,48 @@
     }
   },
   "collection": {
-    "status": "partial",
-    "started_at": "2026-12-17T00:18:21.232850+00:00",
-    "completed_at": "2026-12-17T00:41:43.793386+00:00",
-    "mode": "analysis_only",
+    "status": "retained_previous",
+    "started_at": "2026-12-17T05:59:06.469360+00:00",
+    "completed_at": "2026-12-17T05:59:14.014826+00:00",
+    "mode": "catalog_only",
     "previous_catalog_generation": "64793f9baa9648d4b65065602a5b98ed",
     "catalog": {
-      "status": "partial",
+      "status": "retained_previous",
       "catalog_generation": "64793f9baa9648d4b65065602a5b98ed",
-      "started_at": "2026-12-17T00:12:45.486679+00:00",
-      "completed_at": "2026-12-17T00:18:08.612468+00:00",
+      "started_at": "2026-12-17T05:59:07.524202+00:00",
+      "completed_at": "2026-12-17T05:59:12.736629+00:00",
       "budget_exhausted": false,
       "failures": [
         {
-          "kind": "pool",
-          "id": "3236",
-          "reason": "parse_error"
+          "kind": "source",
+          "source": "upcoming",
+          "id": "upcoming",
+          "reason": "http_error"
         },
         {
-          "kind": "pool",
-          "id": "3258",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3178",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3181",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3180",
-          "reason": "parse_error"
-        },
-        {
-          "kind": "pool",
-          "id": "3176",
-          "reason": "parse_error"
+          "kind": "source",
+          "source": "results:1",
+          "id": "results:1",
+          "reason": "http_error"
         }
       ],
-      "next_retry_at": "2026-12-17T00:33:08.612468+00:00"
+      "next_retry_at": "2026-12-17T06:14:12.736629+00:00"
     },
     "analysis": {
-      "status": "completed",
+      "status": "skipped",
       "catalog_generation": "64793f9baa9648d4b65065602a5b98ed",
-      "started_at": "2026-12-17T00:18:21.232946+00:00",
-      "completed_at": "2026-12-17T00:41:43.793386+00:00",
+      "started_at": null,
+      "completed_at": "2026-12-17T05:59:14.014789+00:00",
       "budget_exhausted": false,
-      "results": {
-        "updated": 92,
-        "failed": 0,
-        "total": 92
-      },
-      "remaining_teams": 0,
-      "analytics": {
-        "teams": 92,
-        "failed_teams": 0,
-        "stored_teams": 398,
-        "pending_teams": 0,
-        "stale_teams": 0
-      },
       "failures": [],
-      "next_retry_at": null
+      "reason": "catalog_only"
     },
-    "results": {
-      "updated": 92,
-      "failed": 0,
-      "total": 92
-    },
-    "budget_exhausted": false,
-    "remaining_teams": 0,
     "analytics": {
       "teams": 92,
       "failed_teams": 0,
       "stored_teams": 398,
       "pending_teams": 0,
-      "stale_teams": 0
+      "stale_teams": 92
     }
   }
 }
