@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "published_at": "2026-12-24T21:50:08.109627+00:00",
+  "published_at": "2026-12-25T01:45:29.937595+00:00",
   "catalog": {
     "schema_version": 1,
-    "generation": "14d62c6f16ed41c588126473705f02dc",
-    "updated_at": "2026-12-24T21:31:17.945958+00:00",
+    "generation": "9c2dbf04bd654ea7afec4d75228da9b8",
+    "updated_at": "2026-12-25T01:45:28.751178+00:00",
     "refresh_interval_seconds": 3600,
     "matches": [
       {
@@ -19,7 +19,7 @@
         "round_name": "결승전",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Upcoming 2d 18h",
+        "status": "Upcoming 2d 14h",
         "time": "11:00 AM",
         "date": "Sun, December 27, 2026",
         "source_ids": [
@@ -179,7 +179,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:00.283086+00:00",
+          "collected_at": "2026-12-25T01:44:26.881669+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -217,7 +217,7 @@
             "match_format": "BO5",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:31.401688+00:00",
+          "details_collected_at": "2026-12-25T01:40:50.151789+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -230,7 +230,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -391,7 +391,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:09.922633+00:00",
+          "collected_at": "2026-12-25T01:44:04.674404+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -419,7 +419,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:30.220063+00:00",
+          "details_collected_at": "2026-12-25T01:40:40.990346+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3181",
@@ -594,7 +594,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:17.054430+00:00",
+          "collected_at": "2026-12-25T01:44:05.716407+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -622,7 +622,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:51.251285+00:00",
+          "details_collected_at": "2026-12-25T01:40:43.002349+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3181",
@@ -748,7 +748,7 @@
           ],
           "team_b_events": [],
           "cached": true,
-          "collected_at": "2026-12-24T21:29:51.917794+00:00",
+          "collected_at": "2026-12-25T01:44:09.628866+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -776,7 +776,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:29.248931+00:00",
+          "details_collected_at": "2026-12-25T01:40:40.000918+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3181",
@@ -951,7 +951,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:29:55.042632+00:00",
+          "collected_at": "2026-12-25T01:44:07.694558+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -979,7 +979,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:32.245348+00:00",
+          "details_collected_at": "2026-12-25T01:40:42.007818+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3181",
@@ -1214,7 +1214,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:29:56.990008+00:00",
+          "collected_at": "2026-12-25T01:44:11.713301+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -1242,7 +1242,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:35.222545+00:00",
+          "details_collected_at": "2026-12-25T01:40:49.051118+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3176",
@@ -1417,7 +1417,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:29:58.990603+00:00",
+          "collected_at": "2026-12-25T01:44:08.766691+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -1445,7 +1445,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:36.181462+00:00",
+          "details_collected_at": "2026-12-25T01:40:46.974875+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3176",
@@ -1620,7 +1620,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:13.120903+00:00",
+          "collected_at": "2026-12-25T01:44:16.816806+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -1648,7 +1648,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:39.206985+00:00",
+          "details_collected_at": "2026-12-25T01:40:52.968565+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3178",
@@ -1673,7 +1673,7 @@
         "round_name": "상위 1R",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Upcoming 3w 0d",
+        "status": "Upcoming 2w 6d",
         "time": "6:00 PM",
         "date": "Thu, January 14, 2027",
         "source_ids": [
@@ -1823,7 +1823,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:02.000902+00:00",
+          "collected_at": "2026-12-25T01:44:13.772354+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -1851,7 +1851,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:42.252392+00:00",
+          "details_collected_at": "2026-12-25T01:40:51.011529+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3178",
@@ -2070,7 +2070,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:11.009830+00:00",
+          "collected_at": "2026-12-25T01:44:19.972335+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -2098,7 +2098,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:45.225072+00:00",
+          "details_collected_at": "2026-12-25T01:40:54.964083+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3176",
@@ -2273,7 +2273,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:07.167009+00:00",
+          "collected_at": "2026-12-25T01:44:20.826474+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -2301,7 +2301,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:44.411787+00:00",
+          "details_collected_at": "2026-12-25T01:40:56.004527+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3176",
@@ -2476,7 +2476,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:06.175556+00:00",
+          "collected_at": "2026-12-25T01:44:23.133881+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -2504,7 +2504,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:43.079901+00:00",
+          "details_collected_at": "2026-12-25T01:40:57.963684+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3178",
@@ -2529,7 +2529,7 @@
         "round_name": "상위 1R",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Upcoming 3w 1d",
+        "status": "Upcoming 3w 0d",
         "time": "6:00 PM",
         "date": "Fri, January 15, 2027",
         "source_ids": [
@@ -2679,7 +2679,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:14.317493+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": true,
           "live_score": {
             "series_score_a": "0",
@@ -2707,7 +2707,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:26:50.197503+00:00",
+          "details_collected_at": "2026-12-25T01:40:58.974044+00:00",
           "map_pool": [],
           "map_pool_info": {
             "event_id": "3178",
@@ -2842,7 +2842,7 @@
         "round_name": "Main Event Upper Round 2",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Upcoming 3w 2d",
+        "status": "Upcoming 3w 1d",
         "time": "6:00 PM",
         "date": "Sat, January 16, 2027",
         "source_ids": [
@@ -2974,7 +2974,7 @@
         "round_name": "Main Event Upper Round 2",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Upcoming 3w 3d",
+        "status": "Upcoming 3w 2d",
         "time": "6:00 PM",
         "date": "Sun, January 17, 2027",
         "source_ids": [
@@ -3194,7 +3194,7 @@
         "round_name": "Main Event Middle Round 1",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Upcoming 4w 0d",
+        "status": "Upcoming 3w 6d",
         "time": "6:00 PM",
         "date": "Thu, January 21, 2027",
         "source_ids": [
@@ -3282,7 +3282,7 @@
         "round_name": "Main Event Middle Round 1",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Upcoming 4w 1d",
+        "status": "Upcoming 4w 0d",
         "time": "6:00 PM",
         "date": "Fri, January 22, 2027",
         "source_ids": [
@@ -3414,7 +3414,7 @@
         "round_name": "하위 결승",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 2d 6h",
+        "status": "Completed 2d 10h",
         "time": "10:00 AM",
         "date": "Tue, December 22, 2026",
         "status_code": "final",
@@ -3646,7 +3646,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:07.167009+00:00",
+          "collected_at": "2026-12-25T01:44:18.902810+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -3720,7 +3720,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:16.780811+00:00",
+          "details_collected_at": "2026-12-25T01:41:29.350620+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -3733,7 +3733,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -3752,7 +3752,7 @@
         "round_name": "하위 1R",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 3d 4h",
+        "status": "Completed 3d 9h",
         "time": "11:30 AM",
         "date": "Mon, December 21, 2026",
         "status_code": "final",
@@ -3969,7 +3969,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:19.032470+00:00",
+          "collected_at": "2026-12-25T01:44:25.827998+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -4028,7 +4028,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:21.187428+00:00",
+          "details_collected_at": "2026-12-25T01:41:29.968267+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -4041,7 +4041,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -4060,7 +4060,7 @@
         "round_name": "상위 결승",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 3d 6h",
+        "status": "Completed 3d 11h",
         "time": "9:30 AM",
         "date": "Mon, December 21, 2026",
         "status_code": "final",
@@ -4277,7 +4277,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:07.167009+00:00",
+          "collected_at": "2026-12-25T01:44:26.881669+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -4336,7 +4336,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:19.285980+00:00",
+          "details_collected_at": "2026-12-25T01:41:34.020766+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -4349,7 +4349,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -4368,7 +4368,7 @@
         "round_name": "결승전",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 3d 21h",
+        "status": "Completed 4d 2h",
         "time": "6:30 PM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -4585,7 +4585,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.242211+00:00",
+          "collected_at": "2026-12-25T01:44:25.047714+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -4644,7 +4644,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:22.231085+00:00",
+          "details_collected_at": "2026-12-25T01:41:30.967074+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -4657,7 +4657,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -4676,7 +4676,7 @@
         "round_name": "Main Event Semifinals SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 4d 1h",
+        "status": "Completed 4d 5h",
         "time": "3:00 PM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -4898,7 +4898,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:14.317493+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -4962,7 +4962,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:28.339276+00:00",
+          "details_collected_at": "2026-12-25T01:41:32.045745+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -4975,7 +4975,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -4994,7 +4994,7 @@
         "round_name": "결승전",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 4d 5h",
+        "status": "Completed 4d 9h",
         "time": "11:00 AM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -5221,7 +5221,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:25.028142+00:00",
+          "collected_at": "2026-12-25T01:44:28.837019+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -5290,7 +5290,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:25.601921+00:00",
+          "details_collected_at": "2026-12-25T01:41:40.215511+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -5305,7 +5305,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -5324,7 +5324,7 @@
         "round_name": "Main Event Day 2 Gwangju Esports Series Asia 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 4d 12h",
+        "status": "Completed 4d 17h",
         "time": "3:35 AM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -5533,7 +5533,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:21.093917+00:00",
+          "collected_at": "2026-12-25T01:44:33.859496+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -5592,7 +5592,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:31.207931+00:00",
+          "details_collected_at": "2026-12-25T01:41:34.931527+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -5603,7 +5603,7 @@
           "map_pool_info": {
             "event_id": "3258",
             "source": "event:3258",
-            "collected_at": "2026-12-24T21:31:07.865883+00:00",
+            "collected_at": "2026-12-25T01:45:19.719204+00:00",
             "status": "completed",
             "stale": false
           }
@@ -5622,7 +5622,7 @@
         "round_name": "결승전",
         "region": "Pacific",
         "tier": "S-Tier",
-        "status": "Completed 4d 13h",
+        "status": "Completed 4d 17h",
         "time": "3:00 AM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -5816,7 +5816,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.876883+00:00",
+          "collected_at": "2026-12-25T01:44:27.685697+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -5880,7 +5880,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:23.497011+00:00",
+          "details_collected_at": "2026-12-25T01:41:36.159633+00:00",
           "map_pool": [
             "Bind",
             "Corrode",
@@ -5892,7 +5892,7 @@
           "map_pool_info": {
             "event_id": "3236",
             "source": "event:3236",
-            "collected_at": "2026-12-24T21:31:03.875822+00:00",
+            "collected_at": "2026-12-25T01:45:14.690437+00:00",
             "status": "completed",
             "stale": false
           }
@@ -5911,7 +5911,7 @@
         "round_name": "Main Event Day 2 SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 4d 15h",
+        "status": "Completed 4d 19h",
         "time": "1:05 AM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -6128,7 +6128,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.242211+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -6187,7 +6187,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:24.230711+00:00",
+          "details_collected_at": "2026-12-25T01:41:37.966070+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -6200,7 +6200,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -6219,7 +6219,7 @@
         "round_name": "결승전",
         "region": "China",
         "tier": "S-Tier",
-        "status": "Completed 4d 16h",
+        "status": "Completed 4d 20h",
         "time": "12:00 AM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -6421,7 +6421,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:27.901262+00:00",
+          "collected_at": "2026-12-25T01:44:30.680933+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -6485,7 +6485,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:27.312751+00:00",
+          "details_collected_at": "2026-12-25T01:41:44.026815+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -6498,7 +6498,7 @@
           "map_pool_info": {
             "event_id": "3219",
             "source": "event:3219",
-            "collected_at": "2026-12-24T21:31:05.948591+00:00",
+            "collected_at": "2026-12-25T01:45:18.791066+00:00",
             "status": "completed",
             "stale": false
           }
@@ -6517,7 +6517,7 @@
         "round_name": "Main Event Day 2 Gwangju Esports Series Asia 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 4d 16h",
+        "status": "Completed 4d 20h",
         "time": "12:00 AM",
         "date": "Sun, December 20, 2026",
         "status_code": "final",
@@ -6739,7 +6739,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:29:51.917773+00:00",
+          "collected_at": "2026-12-25T01:44:02.172585+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -6803,7 +6803,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:26.434650+00:00",
+          "details_collected_at": "2026-12-25T01:41:37.086474+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -6814,7 +6814,7 @@
           "map_pool_info": {
             "event_id": "3258",
             "source": "event:3258",
-            "collected_at": "2026-12-24T21:31:07.865883+00:00",
+            "collected_at": "2026-12-25T01:45:19.719204+00:00",
             "status": "completed",
             "stale": false
           }
@@ -6833,7 +6833,7 @@
         "round_name": "Main Event Day 2 SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 4d 17h",
+        "status": "Completed 4d 21h",
         "time": "11:00 PM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -7050,7 +7050,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:41.865479+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -7109,7 +7109,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:29.215112+00:00",
+          "details_collected_at": "2026-12-25T01:41:38.922764+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -7122,7 +7122,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -7141,7 +7141,7 @@
         "round_name": "Main Event Day 2 SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 4d 21h",
+        "status": "Completed 5d 2h",
         "time": "6:30 PM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -7363,7 +7363,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:14.317493+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -7427,7 +7427,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:30.389395+00:00",
+          "details_collected_at": "2026-12-25T01:41:46.030733+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -7440,7 +7440,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -7459,7 +7459,7 @@
         "round_name": "Main Event Day 2 SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 1h",
+        "status": "Completed 5d 5h",
         "time": "3:00 PM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -7681,7 +7681,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:41.865479+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -7745,7 +7745,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:32.264995+00:00",
+          "details_collected_at": "2026-12-25T01:41:41.019643+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -7758,7 +7758,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -7777,7 +7777,7 @@
         "round_name": "Phase 3 Semifinals Project Blender 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 5h",
+        "status": "Completed 5d 10h",
         "time": "10:30 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -7999,7 +7999,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:23.231967+00:00",
+          "collected_at": "2026-12-25T01:44:40.982422+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -8063,7 +8063,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:33.364897+00:00",
+          "details_collected_at": "2026-12-25T01:41:58.124065+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -8078,7 +8078,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -8097,7 +8097,7 @@
         "round_name": "Phase 3 Semifinals Project Blender 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 8h",
+        "status": "Completed 5d 12h",
         "time": "8:00 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -8314,7 +8314,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:25.028142+00:00",
+          "collected_at": "2026-12-25T01:44:28.837019+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -8373,7 +8373,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:35.334838+00:00",
+          "details_collected_at": "2026-12-25T01:41:42.016889+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -8388,7 +8388,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -8407,7 +8407,7 @@
         "round_name": "Main Event Day 1 Gwangju Esports Series Asia 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 12h",
+        "status": "Completed 5d 16h",
         "time": "3:45 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -8621,7 +8621,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:09.922633+00:00",
+          "collected_at": "2026-12-25T01:44:04.674404+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -8685,7 +8685,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:34.311815+00:00",
+          "details_collected_at": "2026-12-25T01:41:43.036996+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -8696,7 +8696,7 @@
           "map_pool_info": {
             "event_id": "3258",
             "source": "event:3258",
-            "collected_at": "2026-12-24T21:31:07.865883+00:00",
+            "collected_at": "2026-12-25T01:45:19.719204+00:00",
             "status": "completed",
             "stale": false
           }
@@ -8715,7 +8715,7 @@
         "round_name": "하위 결승",
         "region": "Pacific",
         "tier": "S-Tier",
-        "status": "Completed 5d 13h",
+        "status": "Completed 5d 17h",
         "time": "3:00 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -8914,7 +8914,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:30.874942+00:00",
+          "collected_at": "2026-12-25T01:44:32.681252+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -8983,7 +8983,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:41.494349+00:00",
+          "details_collected_at": "2026-12-25T01:41:47.141243+00:00",
           "map_pool": [
             "Bind",
             "Corrode",
@@ -8995,7 +8995,7 @@
           "map_pool_info": {
             "event_id": "3236",
             "source": "event:3236",
-            "collected_at": "2026-12-24T21:31:03.875822+00:00",
+            "collected_at": "2026-12-25T01:45:14.690437+00:00",
             "status": "completed",
             "stale": false
           }
@@ -9014,7 +9014,7 @@
         "round_name": "Playoffs Semifinals China National Tournament Season 7: Finals",
         "region": "China",
         "tier": "S-Tier",
-        "status": "Completed 5d 13h",
+        "status": "Completed 5d 18h",
         "time": "2:35 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -9192,7 +9192,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:23.863760+00:00",
+          "collected_at": "2026-12-25T01:44:31.673622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -9256,7 +9256,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:37.319908+00:00",
+          "details_collected_at": "2026-12-25T01:41:45.004594+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -9269,7 +9269,7 @@
           "map_pool_info": {
             "event_id": "3219",
             "source": "event:3219",
-            "collected_at": "2026-12-24T21:31:05.948591+00:00",
+            "collected_at": "2026-12-25T01:45:18.791066+00:00",
             "status": "completed",
             "stale": false
           }
@@ -9288,7 +9288,7 @@
         "round_name": "Main Event Day 1 SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 16h",
+        "status": "Completed 5d 20h",
         "time": "12:20 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -9505,7 +9505,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.242211+00:00",
+          "collected_at": "2026-12-25T01:44:25.047714+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -9564,7 +9564,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:42.293048+00:00",
+          "details_collected_at": "2026-12-25T01:41:48.012546+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -9577,7 +9577,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -9596,7 +9596,7 @@
         "round_name": "Playoffs Semifinals China National Tournament Season 7: Finals",
         "region": "China",
         "tier": "S-Tier",
-        "status": "Completed 5d 16h",
+        "status": "Completed 5d 20h",
         "time": "12:00 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -9789,7 +9789,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:27.901262+00:00",
+          "collected_at": "2026-12-25T01:44:35.695009+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -9848,7 +9848,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:36.089715+00:00",
+          "details_collected_at": "2026-12-25T01:41:49.954830+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -9861,7 +9861,7 @@
           "map_pool_info": {
             "event_id": "3219",
             "source": "event:3219",
-            "collected_at": "2026-12-24T21:31:05.948591+00:00",
+            "collected_at": "2026-12-25T01:45:18.791066+00:00",
             "status": "completed",
             "stale": false
           }
@@ -9880,7 +9880,7 @@
         "round_name": "Main Event Day 1 Gwangju Esports Series Asia 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 16h",
+        "status": "Completed 5d 20h",
         "time": "12:00 AM",
         "date": "Sat, December 19, 2026",
         "status_code": "final",
@@ -10102,7 +10102,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:21.093917+00:00",
+          "collected_at": "2026-12-25T01:44:33.859496+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -10166,7 +10166,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:38.442988+00:00",
+          "details_collected_at": "2026-12-25T01:41:49.129052+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -10177,7 +10177,7 @@
           "map_pool_info": {
             "event_id": "3258",
             "source": "event:3258",
-            "collected_at": "2026-12-24T21:31:07.865883+00:00",
+            "collected_at": "2026-12-25T01:45:19.719204+00:00",
             "status": "completed",
             "stale": false
           }
@@ -10196,7 +10196,7 @@
         "round_name": "Main Event Day 1 SEN City Classic 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 5d 20h",
+        "status": "Completed 6d 0h",
         "time": "8:00 PM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -10418,7 +10418,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -10482,7 +10482,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:39.373294+00:00",
+          "details_collected_at": "2026-12-25T01:41:51.062266+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -10495,7 +10495,7 @@
           "map_pool_info": {
             "event_id": "3265",
             "source": "event:3265",
-            "collected_at": "2026-12-24T21:31:01.962039+00:00",
+            "collected_at": "2026-12-25T01:45:13.758213+00:00",
             "status": "completed",
             "stale": false
           }
@@ -10514,7 +10514,7 @@
         "round_name": "결승전",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 6d 1h",
+        "status": "Completed 6d 5h",
         "time": "3:00 PM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -10705,7 +10705,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.847144+00:00",
+          "collected_at": "2026-12-25T01:44:36.655456+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -10774,7 +10774,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:43.575624+00:00",
+          "details_collected_at": "2026-12-25T01:41:54.171401+00:00",
           "map_pool": [
             "Abyss",
             "Corrode",
@@ -10786,7 +10786,7 @@
           "map_pool_info": {
             "event_id": "3180",
             "source": "event:3180",
-            "collected_at": "2026-12-24T21:31:08.909996+00:00",
+            "collected_at": "2026-12-25T01:45:20.721210+00:00",
             "status": "completed",
             "stale": false
           }
@@ -10805,7 +10805,7 @@
         "round_name": "Phase 3 Quarterfinals Project Blender 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 6d 4h",
+        "status": "Completed 6d 8h",
         "time": "12:20 PM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -11022,7 +11022,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:07.167009+00:00",
+          "collected_at": "2026-12-25T01:44:18.902810+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -11081,7 +11081,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:40.351839+00:00",
+          "details_collected_at": "2026-12-25T01:42:10.051613+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -11096,7 +11096,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -11115,7 +11115,7 @@
         "round_name": "Phase 3 Quarterfinals Project Blender 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 6d 6h",
+        "status": "Completed 6d 10h",
         "time": "10:00 AM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -11332,7 +11332,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:29.350902+00:00",
+          "collected_at": "2026-12-25T01:44:40.982422+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -11391,7 +11391,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:46.337908+00:00",
+          "details_collected_at": "2026-12-25T01:41:52.029878+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -11406,7 +11406,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -11425,7 +11425,7 @@
         "round_name": "Phase 3 Quarterfinals Project Blender 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 6d 9h",
+        "status": "Completed 6d 13h",
         "time": "7:25 AM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -11642,7 +11642,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:25.028142+00:00",
+          "collected_at": "2026-12-25T01:44:28.837019+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -11701,7 +11701,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:50.212028+00:00",
+          "details_collected_at": "2026-12-25T01:41:52.964950+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -11716,7 +11716,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -11735,7 +11735,7 @@
         "round_name": "하위 1R",
         "region": "Pacific",
         "tier": "S-Tier",
-        "status": "Completed 6d 10h",
+        "status": "Completed 6d 14h",
         "time": "6:05 AM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -11912,7 +11912,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:30.874942+00:00",
+          "collected_at": "2026-12-25T01:44:37.739862+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -11971,7 +11971,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:45.269431+00:00",
+          "details_collected_at": "2026-12-25T01:41:54.913754+00:00",
           "map_pool": [
             "Bind",
             "Corrode",
@@ -11983,7 +11983,7 @@
           "map_pool_info": {
             "event_id": "3236",
             "source": "event:3236",
-            "collected_at": "2026-12-24T21:31:03.875822+00:00",
+            "collected_at": "2026-12-25T01:45:14.690437+00:00",
             "status": "completed",
             "stale": false
           }
@@ -12002,7 +12002,7 @@
         "round_name": "Phase 3 Quarterfinals Project Blender 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 6d 11h",
+        "status": "Completed 6d 15h",
         "time": "5:00 AM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -12183,7 +12183,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:25.838872+00:00",
+          "collected_at": "2026-12-25T01:44:39.653886+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -12242,7 +12242,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:44.529068+00:00",
+          "details_collected_at": "2026-12-25T01:42:01.059211+00:00",
           "map_pool": [
             "Abyss",
             "Ascent",
@@ -12257,7 +12257,7 @@
           "map_pool_info": {
             "event_id": "3122",
             "source": "event:3122",
-            "collected_at": "2026-12-24T21:31:05.208577+00:00",
+            "collected_at": "2026-12-25T01:45:16.916209+00:00",
             "status": "completed",
             "stale": false
           }
@@ -12276,7 +12276,7 @@
         "round_name": "상위 결승",
         "region": "Pacific",
         "tier": "S-Tier",
-        "status": "Completed 6d 13h",
+        "status": "Completed 6d 17h",
         "time": "3:00 AM",
         "date": "Fri, December 18, 2026",
         "status_code": "final",
@@ -12465,7 +12465,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.876883+00:00",
+          "collected_at": "2026-12-25T01:44:27.685697+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -12524,7 +12524,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:49.310384+00:00",
+          "details_collected_at": "2026-12-25T01:41:56.067582+00:00",
           "map_pool": [
             "Bind",
             "Corrode",
@@ -12536,7 +12536,7 @@
           "map_pool_info": {
             "event_id": "3236",
             "source": "event:3236",
-            "collected_at": "2026-12-24T21:31:03.875822+00:00",
+            "collected_at": "2026-12-25T01:45:14.690437+00:00",
             "status": "completed",
             "stale": false
           }
@@ -12555,7 +12555,7 @@
         "round_name": "Main Event Round Robin Last Chance Qualifier",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 6d 21h",
+        "status": "Completed 1w 0d",
         "time": "7:20 PM",
         "date": "Thu, December 17, 2026",
         "status_code": "final",
@@ -12732,7 +12732,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:35.940558+00:00",
+          "collected_at": "2026-12-25T01:44:38.739613+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -12791,7 +12791,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:48.174657+00:00",
+          "details_collected_at": "2026-12-25T01:41:56.879193+00:00",
           "map_pool": [
             "Abyss",
             "Corrode",
@@ -12803,7 +12803,7 @@
           "map_pool_info": {
             "event_id": "3180",
             "source": "event:3180",
-            "collected_at": "2026-12-24T21:31:08.909996+00:00",
+            "collected_at": "2026-12-25T01:45:20.721210+00:00",
             "status": "completed",
             "stale": false
           }
@@ -13008,7 +13008,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.847144+00:00",
+          "collected_at": "2026-12-25T01:44:36.655456+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -13072,7 +13072,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:47.337040+00:00",
+          "details_collected_at": "2026-12-25T01:42:00.029349+00:00",
           "map_pool": [
             "Abyss",
             "Corrode",
@@ -13084,7 +13084,7 @@
           "map_pool_info": {
             "event_id": "3180",
             "source": "event:3180",
-            "collected_at": "2026-12-24T21:31:08.909996+00:00",
+            "collected_at": "2026-12-25T01:45:20.721210+00:00",
             "status": "completed",
             "stale": false
           }
@@ -13321,7 +13321,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:35.940558+00:00",
+          "collected_at": "2026-12-25T01:44:38.739613+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -13385,7 +13385,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:52.357352+00:00",
+          "details_collected_at": "2026-12-25T01:41:59.064376+00:00",
           "map_pool": [
             "Abyss",
             "Corrode",
@@ -13397,7 +13397,7 @@
           "map_pool_info": {
             "event_id": "3180",
             "source": "event:3180",
-            "collected_at": "2026-12-24T21:31:08.909996+00:00",
+            "collected_at": "2026-12-25T01:45:20.721210+00:00",
             "status": "completed",
             "stale": false
           }
@@ -13638,7 +13638,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:19.032470+00:00",
+          "collected_at": "2026-12-25T01:44:25.827998+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -13702,7 +13702,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:53.281633+00:00",
+          "details_collected_at": "2026-12-25T01:42:02.006713+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -13715,7 +13715,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -13956,7 +13956,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:00.283086+00:00",
+          "collected_at": "2026-12-25T01:44:26.881669+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -14020,7 +14020,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:51.360095+00:00",
+          "details_collected_at": "2026-12-25T01:42:03.060884+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -14033,7 +14033,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -14218,7 +14218,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:30.874942+00:00",
+          "collected_at": "2026-12-25T01:44:32.681252+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -14282,7 +14282,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:56.525352+00:00",
+          "details_collected_at": "2026-12-25T01:42:05.124146+00:00",
           "map_pool": [
             "Bind",
             "Corrode",
@@ -14294,7 +14294,7 @@
           "map_pool_info": {
             "event_id": "3236",
             "source": "event:3236",
-            "collected_at": "2026-12-24T21:31:03.875822+00:00",
+            "collected_at": "2026-12-25T01:45:14.690437+00:00",
             "status": "completed",
             "stale": false
           }
@@ -14518,7 +14518,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:26.899301+00:00",
+          "collected_at": "2026-12-25T01:44:37.739862+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -14577,7 +14577,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:54.345247+00:00",
+          "details_collected_at": "2026-12-25T01:42:04.077075+00:00",
           "map_pool": [
             "Bind",
             "Corrode",
@@ -14589,7 +14589,7 @@
           "map_pool_info": {
             "event_id": "3236",
             "source": "event:3236",
-            "collected_at": "2026-12-24T21:31:03.875822+00:00",
+            "collected_at": "2026-12-25T01:45:14.690437+00:00",
             "status": "completed",
             "stale": false
           }
@@ -14794,7 +14794,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.847144+00:00",
+          "collected_at": "2026-12-25T01:44:36.655456+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -14858,7 +14858,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:27:55.537561+00:00",
+          "details_collected_at": "2026-12-25T01:42:09.140260+00:00",
           "map_pool": [
             "Haven",
             "Lotus",
@@ -14867,7 +14867,7 @@
           "map_pool_info": {
             "event_id": "3188",
             "source": "event:3188",
-            "collected_at": "2026-12-24T21:31:15.851770+00:00",
+            "collected_at": "2026-12-25T01:45:21.663200+00:00",
             "status": "completed",
             "stale": false
           }
@@ -15006,7 +15006,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:33.844318+00:00",
+          "collected_at": "2026-12-25T01:44:42.661331+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -15044,7 +15044,7 @@
             "match_format": "BO5",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:00.443438+00:00",
+          "details_collected_at": "2026-12-25T01:42:07.150550+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -15057,7 +15057,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -15226,7 +15226,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:07.167009+00:00",
+          "collected_at": "2026-12-25T01:44:18.902810+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -15254,7 +15254,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:27:57.357073+00:00",
+          "details_collected_at": "2026-12-25T01:42:06.050567+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -15267,7 +15267,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -15395,7 +15395,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:34.838354+00:00",
+          "collected_at": "2026-12-25T01:44:45.654266+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -15418,7 +15418,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:02.211545+00:00",
+          "details_collected_at": "2026-12-25T01:42:10.935582+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -15431,7 +15431,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -15595,7 +15595,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:19.032470+00:00",
+          "collected_at": "2026-12-25T01:44:26.881669+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -15618,7 +15618,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:27:59.161377+00:00",
+          "details_collected_at": "2026-12-25T01:42:07.966196+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -15631,7 +15631,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -15756,7 +15756,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:29.829343+00:00",
+          "collected_at": "2026-12-25T01:44:44.642820+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -15784,7 +15784,7 @@
             "match_format": "BO3",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:27:58.282547+00:00",
+          "details_collected_at": "2026-12-25T01:42:14.020782+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -15797,7 +15797,7 @@
           "map_pool_info": {
             "event_id": "3247",
             "source": "event:3247",
-            "collected_at": "2026-12-24T21:31:03.055253+00:00",
+            "collected_at": "2026-12-25T01:45:17.813996+00:00",
             "status": "completed",
             "stale": false
           }
@@ -15816,7 +15816,7 @@
         "round_name": "결승전",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 1w 3d",
+        "status": "Completed 1w 4d",
         "time": "8:00 PM",
         "date": "Sun, December 13, 2026",
         "status_code": "final",
@@ -16038,7 +16038,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.156370+00:00",
+          "collected_at": "2026-12-25T01:44:48.896620+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -16102,7 +16102,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:01.584086+00:00",
+          "details_collected_at": "2026-12-25T01:42:12.231128+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -16115,7 +16115,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -16337,7 +16337,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:37.906044+00:00",
+          "collected_at": "2026-12-25T01:44:43.706182+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -16406,7 +16406,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:14.384223+00:00",
+          "details_collected_at": "2026-12-25T01:42:13.085281+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -16419,7 +16419,7 @@
           "map_pool_info": {
             "event_id": "3124",
             "source": "event:3124",
-            "collected_at": "2026-12-24T21:31:15.035280+00:00",
+            "collected_at": "2026-12-25T01:45:22.863446+00:00",
             "status": "completed",
             "stale": false
           }
@@ -16660,7 +16660,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:29:55.042632+00:00",
+          "collected_at": "2026-12-25T01:44:07.694558+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -16724,7 +16724,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:05.386511+00:00",
+          "details_collected_at": "2026-12-25T01:42:18.083952+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -16737,7 +16737,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -16978,7 +16978,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.156370+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -17042,7 +17042,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:03.422174+00:00",
+          "details_collected_at": "2026-12-25T01:42:16.113975+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -17055,7 +17055,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -17074,7 +17074,7 @@
         "round_name": "Main Event Semifinals Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 4d",
+        "status": "Completed 1w 5d",
         "time": "8:00 PM",
         "date": "Sat, December 12, 2026",
         "status_code": "final",
@@ -17291,7 +17291,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:41.865479+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -17350,7 +17350,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:04.251716+00:00",
+          "details_collected_at": "2026-12-25T01:42:15.019758+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -17363,7 +17363,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -17382,7 +17382,7 @@
         "round_name": "Main Event Quarterfinals Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 4d",
+        "status": "Completed 1w 5d",
         "time": "6:25 PM",
         "date": "Sat, December 12, 2026",
         "status_code": "final",
@@ -17594,7 +17594,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.156370+00:00",
+          "collected_at": "2026-12-25T01:44:48.896620+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -17648,7 +17648,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:06.157373+00:00",
+          "details_collected_at": "2026-12-25T01:42:35.902935+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -17661,7 +17661,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -17680,7 +17680,7 @@
         "round_name": "Main Event Quarterfinals Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 4d",
+        "status": "Completed 1w 5d",
         "time": "5:00 PM",
         "date": "Sat, December 12, 2026",
         "status_code": "final",
@@ -17892,7 +17892,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:39.093353+00:00",
+          "collected_at": "2026-12-25T01:44:50.913086+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -17946,7 +17946,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:08.224559+00:00",
+          "details_collected_at": "2026-12-25T01:42:25.939584+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -17959,7 +17959,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -18210,7 +18210,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:40.048452+00:00",
+          "collected_at": "2026-12-25T01:44:46.816276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -18284,7 +18284,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:07.734692+00:00",
+          "details_collected_at": "2026-12-25T01:42:17.312444+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -18297,7 +18297,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -18538,7 +18538,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:37.214654+00:00",
+          "collected_at": "2026-12-25T01:44:52.967133+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -18602,7 +18602,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:11.466843+00:00",
+          "details_collected_at": "2026-12-25T01:42:19.169849+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -18615,7 +18615,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -18848,7 +18848,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:44.988249+00:00",
+          "collected_at": "2026-12-25T01:44:47.768996+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -18912,7 +18912,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:09.348324+00:00",
+          "details_collected_at": "2026-12-25T01:42:20.072251+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -18925,7 +18925,7 @@
           "map_pool_info": {
             "event_id": "3210",
             "source": "event:3210",
-            "collected_at": "2026-12-24T21:31:13.515848+00:00",
+            "collected_at": "2026-12-25T01:45:25.236630+00:00",
             "status": "completed",
             "stale": false
           }
@@ -18944,7 +18944,7 @@
         "round_name": "Main Event Day 2 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 5d",
+        "status": "Completed 1w 6d",
         "time": "8:10 PM",
         "date": "Fri, December 11, 2026",
         "status_code": "final",
@@ -19166,7 +19166,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:17.054430+00:00",
+          "collected_at": "2026-12-25T01:44:25.047714+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -19230,7 +19230,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:10.394470+00:00",
+          "details_collected_at": "2026-12-25T01:42:22.063571+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -19243,7 +19243,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -19262,7 +19262,7 @@
         "round_name": "Main Event Day 2 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 5d",
+        "status": "Completed 1w 6d",
         "time": "7:20 PM",
         "date": "Fri, December 11, 2026",
         "status_code": "final",
@@ -19484,7 +19484,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:42.222523+00:00",
+          "collected_at": "2026-12-25T01:44:50.011022+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -19548,7 +19548,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:15.453137+00:00",
+          "details_collected_at": "2026-12-25T01:42:21.089248+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -19561,7 +19561,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -19580,7 +19580,7 @@
         "round_name": "Main Event Day 2 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 5d",
+        "status": "Completed 1w 6d",
         "time": "5:50 PM",
         "date": "Fri, December 11, 2026",
         "status_code": "final",
@@ -19797,7 +19797,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:39.093353+00:00",
+          "collected_at": "2026-12-25T01:44:50.913086+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -19856,7 +19856,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:18.122617+00:00",
+          "details_collected_at": "2026-12-25T01:42:27.945553+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -19869,7 +19869,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -19888,7 +19888,7 @@
         "round_name": "Main Event Day 2 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 5d",
+        "status": "Completed 1w 6d",
         "time": "5:00 PM",
         "date": "Fri, December 11, 2026",
         "status_code": "final",
@@ -20105,7 +20105,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:41.865479+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -20164,7 +20164,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:12.291242+00:00",
+          "details_collected_at": "2026-12-25T01:42:22.986428+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -20177,7 +20177,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -20196,7 +20196,7 @@
         "round_name": "Main Event Day 2 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 5d",
+        "status": "Completed 1w 6d",
         "time": "5:00 PM",
         "date": "Fri, December 11, 2026",
         "status_code": "final",
@@ -20413,7 +20413,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:14.317493+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -20472,7 +20472,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:13.243429+00:00",
+          "details_collected_at": "2026-12-25T01:42:23.980311+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -20485,7 +20485,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -20721,7 +20721,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:42.222523+00:00",
+          "collected_at": "2026-12-25T01:44:50.011022+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -20780,7 +20780,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:16.408591+00:00",
+          "details_collected_at": "2026-12-25T01:42:25.043621+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -20793,7 +20793,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -21029,7 +21029,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.242211+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -21088,7 +21088,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:17.311922+00:00",
+          "details_collected_at": "2026-12-25T01:42:26.998436+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -21101,7 +21101,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -21337,7 +21337,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.156370+00:00",
+          "collected_at": "2026-12-25T01:44:48.896620+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -21396,7 +21396,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:24.341528+00:00",
+          "details_collected_at": "2026-12-25T01:42:32.107069+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -21409,7 +21409,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -21650,7 +21650,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:39.093353+00:00",
+          "collected_at": "2026-12-25T01:44:50.913086+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -21714,7 +21714,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:22.345170+00:00",
+          "details_collected_at": "2026-12-25T01:42:29.040648+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -21727,7 +21727,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -21968,7 +21968,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:41.865479+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -22032,7 +22032,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:20.323456+00:00",
+          "details_collected_at": "2026-12-25T01:42:49.015617+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -22045,7 +22045,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -22254,7 +22254,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:40.867377+00:00",
+          "collected_at": "2026-12-25T01:44:51.679123+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -22318,7 +22318,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:19.438257+00:00",
+          "details_collected_at": "2026-12-25T01:42:30.072734+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -22331,7 +22331,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -22582,7 +22582,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:46.198664+00:00",
+          "collected_at": "2026-12-25T01:44:54.994546+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -22656,7 +22656,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:21.580643+00:00",
+          "details_collected_at": "2026-12-25T01:42:31.273182+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -22669,7 +22669,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -22905,7 +22905,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:37.214654+00:00",
+          "collected_at": "2026-12-25T01:44:52.967133+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -22964,7 +22964,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:29.294670+00:00",
+          "details_collected_at": "2026-12-25T01:42:34.086959+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -22977,7 +22977,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -23213,7 +23213,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:44.988249+00:00",
+          "collected_at": "2026-12-25T01:44:53.865746+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -23272,7 +23272,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:27.099203+00:00",
+          "details_collected_at": "2026-12-25T01:42:32.941890+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -23285,7 +23285,7 @@
           "map_pool_info": {
             "event_id": "3210",
             "source": "event:3210",
-            "collected_at": "2026-12-24T21:31:13.515848+00:00",
+            "collected_at": "2026-12-25T01:45:25.236630+00:00",
             "status": "completed",
             "stale": false
           }
@@ -23513,7 +23513,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:44.988249+00:00",
+          "collected_at": "2026-12-25T01:44:47.768996+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -23572,7 +23572,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:23.241605+00:00",
+          "details_collected_at": "2026-12-25T01:42:34.966894+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -23585,7 +23585,7 @@
           "map_pool_info": {
             "event_id": "3210",
             "source": "event:3210",
-            "collected_at": "2026-12-24T21:31:13.515848+00:00",
+            "collected_at": "2026-12-25T01:45:25.236630+00:00",
             "status": "completed",
             "stale": false
           }
@@ -23821,7 +23821,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:42.222523+00:00",
+          "collected_at": "2026-12-25T01:44:50.913086+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -23880,7 +23880,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:25.267801+00:00",
+          "details_collected_at": "2026-12-25T01:42:39.006686+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -23893,7 +23893,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -24129,7 +24129,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:17.054430+00:00",
+          "collected_at": "2026-12-25T01:44:23.819390+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -24188,7 +24188,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:30.215571+00:00",
+          "details_collected_at": "2026-12-25T01:42:36.967422+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -24201,7 +24201,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -24220,7 +24220,7 @@
         "round_name": "Main Event Day 1 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 6d",
+        "status": "Completed 2w 0d",
         "time": "7:00 PM",
         "date": "Thu, December 10, 2026",
         "status_code": "final",
@@ -24442,7 +24442,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:42.222523+00:00",
+          "collected_at": "2026-12-25T01:44:50.011022+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -24506,7 +24506,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:26.459516+00:00",
+          "details_collected_at": "2026-12-25T01:42:43.104737+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -24519,7 +24519,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -24538,7 +24538,7 @@
         "round_name": "Main Event Day 1 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 6d",
+        "status": "Completed 2w 0d",
         "time": "7:00 PM",
         "date": "Thu, December 10, 2026",
         "status_code": "final",
@@ -24760,7 +24760,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:05.068230+00:00",
+          "collected_at": "2026-12-25T01:44:23.133881+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -24824,7 +24824,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:28.529793+00:00",
+          "details_collected_at": "2026-12-25T01:42:38.080688+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -24837,7 +24837,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -24856,7 +24856,7 @@
         "round_name": "Main Event Day 1 Red Bull Home Ground 2026",
         "region": "Other",
         "tier": "Other",
-        "status": "Completed 1w 6d",
+        "status": "Completed 2w 0d",
         "time": "7:00 PM",
         "date": "Thu, December 10, 2026",
         "status_code": "final",
@@ -25073,7 +25073,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:41.865479+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -25132,7 +25132,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:32.211073+00:00",
+          "details_collected_at": "2026-12-25T01:42:39.957908+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -25145,7 +25145,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -25386,7 +25386,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:39.093353+00:00",
+          "collected_at": "2026-12-25T01:44:50.913086+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -25450,7 +25450,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:31.361505+00:00",
+          "details_collected_at": "2026-12-25T01:42:42.045664+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -25463,7 +25463,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -25699,7 +25699,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:17.054430+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -25758,7 +25758,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:35.335249+00:00",
+          "details_collected_at": "2026-12-25T01:42:41.035079+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -25771,7 +25771,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -26007,7 +26007,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:32.156370+00:00",
+          "collected_at": "2026-12-25T01:44:48.896620+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -26066,7 +26066,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:37.349351+00:00",
+          "details_collected_at": "2026-12-25T01:42:47.017071+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -26079,7 +26079,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -26315,7 +26315,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:20.062339+00:00",
+          "collected_at": "2026-12-25T01:44:56.042566+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -26374,7 +26374,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:33.371923+00:00",
+          "details_collected_at": "2026-12-25T01:42:44.097813+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -26387,7 +26387,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -26628,7 +26628,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:15.242211+00:00",
+          "collected_at": "2026-12-25T01:44:25.047714+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -26692,7 +26692,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:34.357056+00:00",
+          "details_collected_at": "2026-12-25T01:42:45.088569+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -26705,7 +26705,7 @@
           "map_pool_info": {
             "event_id": "3121",
             "source": "event:3121",
-            "collected_at": "2026-12-24T21:31:13.943873+00:00",
+            "collected_at": "2026-12-25T01:45:25.808380+00:00",
             "status": "completed",
             "stale": false
           }
@@ -26946,7 +26946,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:44.151250+00:00",
+          "collected_at": "2026-12-25T01:45:01.983303+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -27010,7 +27010,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:36.381496+00:00",
+          "details_collected_at": "2026-12-25T01:42:46.124260+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -27023,7 +27023,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -27264,7 +27264,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:52.044754+00:00",
+          "collected_at": "2026-12-25T01:44:57.836235+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -27328,7 +27328,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:38.496373+00:00",
+          "details_collected_at": "2026-12-25T01:42:52.068994+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -27341,7 +27341,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -27522,7 +27522,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:46.878011+00:00",
+          "collected_at": "2026-12-25T01:44:56.687858+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -27586,7 +27586,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:46.565536+00:00",
+          "details_collected_at": "2026-12-25T01:42:56.081070+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -27599,7 +27599,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -27800,7 +27800,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:49.838424+00:00",
+          "collected_at": "2026-12-25T01:44:59.649415+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -27864,7 +27864,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:41.511493+00:00",
+          "details_collected_at": "2026-12-25T01:42:48.014500+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -27877,7 +27877,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -28041,7 +28041,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:47.830067+00:00",
+          "collected_at": "2026-12-25T01:44:58.644129+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -28100,7 +28100,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:47.178362+00:00",
+          "details_collected_at": "2026-12-25T01:42:50.973246+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -28113,7 +28113,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -28326,7 +28326,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:46.878011+00:00",
+          "collected_at": "2026-12-25T01:44:56.687858+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -28390,7 +28390,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:39.623048+00:00",
+          "details_collected_at": "2026-12-25T01:42:50.151213+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -28403,7 +28403,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -28562,7 +28562,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:49.010512+00:00",
+          "collected_at": "2026-12-25T01:45:08.789867+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -28580,7 +28580,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:40.012098+00:00",
+          "details_collected_at": "2026-12-25T01:42:52.811624+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -28593,7 +28593,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -28834,7 +28834,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:44.151250+00:00",
+          "collected_at": "2026-12-25T01:45:01.983303+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -28898,7 +28898,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:42.575201+00:00",
+          "details_collected_at": "2026-12-25T01:42:54.101767+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -28911,7 +28911,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -29070,7 +29070,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:49.010512+00:00",
+          "collected_at": "2026-12-25T01:45:08.789867+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -29088,7 +29088,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:44.262279+00:00",
+          "details_collected_at": "2026-12-25T01:43:25.806772+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -29101,7 +29101,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -29260,7 +29260,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:52.044754+00:00",
+          "collected_at": "2026-12-25T01:45:08.789867+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -29278,7 +29278,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:43.002168+00:00",
+          "details_collected_at": "2026-12-25T01:42:57.823774+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -29291,7 +29291,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -29450,7 +29450,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:52.044754+00:00",
+          "collected_at": "2026-12-25T01:44:57.836235+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -29468,7 +29468,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:45.046822+00:00",
+          "details_collected_at": "2026-12-25T01:42:54.817924+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -29481,7 +29481,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -29694,7 +29694,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:46.878011+00:00",
+          "collected_at": "2026-12-25T01:44:56.687858+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -29758,7 +29758,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:54.627479+00:00",
+          "details_collected_at": "2026-12-25T01:42:57.098155+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -29771,7 +29771,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -29930,7 +29930,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:46.198664+00:00",
+          "collected_at": "2026-12-25T01:44:54.994546+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -29948,7 +29948,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:49.139755+00:00",
+          "details_collected_at": "2026-12-25T01:42:59.807073+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -29961,7 +29961,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -30162,7 +30162,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:49.838424+00:00",
+          "collected_at": "2026-12-25T01:44:59.649415+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "2",
@@ -30226,7 +30226,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:56.452221+00:00",
+          "details_collected_at": "2026-12-25T01:43:02.046044+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -30239,7 +30239,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -30398,7 +30398,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:13.120903+00:00",
+          "collected_at": "2026-12-25T01:44:15.879731+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -30416,7 +30416,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:48.299423+00:00",
+          "details_collected_at": "2026-12-25T01:42:58.883077+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -30429,7 +30429,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -30588,7 +30588,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:40.048452+00:00",
+          "collected_at": "2026-12-25T01:44:46.816276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -30606,7 +30606,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:51.166800+00:00",
+          "details_collected_at": "2026-12-25T01:43:00.845669+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -30619,7 +30619,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -30778,7 +30778,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:49.010512+00:00",
+          "collected_at": "2026-12-25T01:45:08.789867+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -30796,7 +30796,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:50.032296+00:00",
+          "details_collected_at": "2026-12-25T01:43:03.811889+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -30809,7 +30809,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -31013,7 +31013,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:44.151250+00:00",
+          "collected_at": "2026-12-25T01:45:01.983303+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -31072,7 +31072,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:52.338111+00:00",
+          "details_collected_at": "2026-12-25T01:43:06.027302+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -31085,7 +31085,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -31244,7 +31244,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:49.010512+00:00",
+          "collected_at": "2026-12-25T01:45:08.789867+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -31262,7 +31262,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:53.000577+00:00",
+          "details_collected_at": "2026-12-25T01:43:02.846587+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -31275,7 +31275,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -31434,7 +31434,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:13.120903+00:00",
+          "collected_at": "2026-12-25T01:44:15.879731+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -31452,7 +31452,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:58.022786+00:00",
+          "details_collected_at": "2026-12-25T01:43:06.849162+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -31465,7 +31465,7 @@
           "map_pool_info": {
             "event_id": "3251",
             "source": "event:3251",
-            "collected_at": "2026-12-24T21:31:10.894947+00:00",
+            "collected_at": "2026-12-25T01:45:27.816677+00:00",
             "status": "completed",
             "stale": false
           }
@@ -31661,7 +31661,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:47.830067+00:00",
+          "collected_at": "2026-12-25T01:44:58.644129+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -31720,7 +31720,7 @@
               }
             ]
           },
-          "details_collected_at": "2026-12-24T21:28:57.465366+00:00",
+          "details_collected_at": "2026-12-25T01:43:05.028241+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -31733,7 +31733,7 @@
           "map_pool_info": {
             "event_id": "3207",
             "source": "event:3207",
-            "collected_at": "2026-12-24T21:31:11.987095+00:00",
+            "collected_at": "2026-12-25T01:45:23.726992+00:00",
             "status": "completed",
             "stale": false
           }
@@ -31752,7 +31752,7 @@
         "round_name": "결승전",
         "region": "Americas",
         "tier": "S-Tier",
-        "status": "Completed 2w 3d",
+        "status": "Completed 2w 4d",
         "time": "6:50 PM",
         "date": "Sun, December 6, 2026",
         "status_code": "final",
@@ -31862,7 +31862,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:53.725689+00:00",
+          "collected_at": "2026-12-25T01:45:05.755013+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "3",
@@ -31890,7 +31890,7 @@
             "match_format": "BO5",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:55.402081+00:00",
+          "details_collected_at": "2026-12-25T01:43:08.004739+00:00",
           "map_pool": [
             "Abyss",
             "Bind",
@@ -31903,7 +31903,7 @@
           "map_pool_info": {
             "event_id": "3184",
             "source": "event:3184",
-            "collected_at": "2026-12-24T21:31:17.923947+00:00",
+            "collected_at": "2026-12-25T01:45:28.735169+00:00",
             "status": "completed",
             "stale": false
           }
@@ -31994,7 +31994,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:04.654622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -32012,7 +32012,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:59.214736+00:00",
+          "details_collected_at": "2026-12-25T01:43:09.851585+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32024,7 +32024,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32099,7 +32099,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:02.647152+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -32117,7 +32117,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:05.985895+00:00",
+          "details_collected_at": "2026-12-25T01:43:08.798599+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32129,7 +32129,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32212,7 +32212,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -32230,7 +32230,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:28:59.987523+00:00",
+          "details_collected_at": "2026-12-25T01:43:10.794710+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32242,7 +32242,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32317,7 +32317,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:55.835099+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -32335,7 +32335,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:01.139673+00:00",
+          "details_collected_at": "2026-12-25T01:43:11.838989+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32347,7 +32347,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32438,7 +32438,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -32456,7 +32456,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:09.988948+00:00",
+          "details_collected_at": "2026-12-25T01:43:13.841016+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32468,7 +32468,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32547,7 +32547,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:53.838013+00:00",
+          "collected_at": "2026-12-25T01:45:06.657413+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -32565,7 +32565,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:03.150923+00:00",
+          "details_collected_at": "2026-12-25T01:43:14.799349+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32577,7 +32577,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32652,7 +32652,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:56.842266+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -32670,7 +32670,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:01.985820+00:00",
+          "details_collected_at": "2026-12-25T01:43:12.785510+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32682,7 +32682,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32761,7 +32761,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -32779,7 +32779,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:03.991406+00:00",
+          "details_collected_at": "2026-12-25T01:43:15.830274+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32791,7 +32791,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32870,7 +32870,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:56.842266+00:00",
+          "collected_at": "2026-12-25T01:45:04.654622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -32888,7 +32888,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:07.153354+00:00",
+          "details_collected_at": "2026-12-25T01:43:17.831647+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -32900,7 +32900,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -32991,7 +32991,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:06.657413+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -33009,7 +33009,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:05.142935+00:00",
+          "details_collected_at": "2026-12-25T01:43:18.786704+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33021,7 +33021,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33092,7 +33092,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -33110,7 +33110,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:09.146928+00:00",
+          "details_collected_at": "2026-12-25T01:43:16.786341+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33122,7 +33122,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33205,7 +33205,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -33223,7 +33223,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:18.993758+00:00",
+          "details_collected_at": "2026-12-25T01:43:19.825506+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33235,7 +33235,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33310,7 +33310,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:54.838768+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -33328,7 +33328,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:08.000136+00:00",
+          "details_collected_at": "2026-12-25T01:43:20.789265+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33340,7 +33340,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33423,7 +33423,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -33441,7 +33441,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:16.166663+00:00",
+          "details_collected_at": "2026-12-25T01:43:35.792651+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33453,7 +33453,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33540,7 +33540,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:03.833069+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -33558,7 +33558,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:11.128447+00:00",
+          "details_collected_at": "2026-12-25T01:43:21.821796+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33570,7 +33570,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33649,7 +33649,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:55.835099+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -33667,7 +33667,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:12.992571+00:00",
+          "details_collected_at": "2026-12-25T01:43:23.825616+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33679,7 +33679,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33758,7 +33758,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:55.835099+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -33776,7 +33776,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:12.089317+00:00",
+          "details_collected_at": "2026-12-25T01:43:22.790342+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33788,7 +33788,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33879,7 +33879,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:03.833069+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -33897,7 +33897,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:14.161727+00:00",
+          "details_collected_at": "2026-12-25T01:43:52.865014+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -33909,7 +33909,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -33988,7 +33988,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34006,7 +34006,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:17.000373+00:00",
+          "details_collected_at": "2026-12-25T01:43:24.816278+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34018,7 +34018,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34093,7 +34093,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:06.657413+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -34111,7 +34111,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:14.998464+00:00",
+          "details_collected_at": "2026-12-25T01:43:26.836987+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34123,7 +34123,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34198,7 +34198,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34216,7 +34216,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:20.999265+00:00",
+          "details_collected_at": "2026-12-25T01:43:27.790419+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34228,7 +34228,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34311,7 +34311,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -34329,7 +34329,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:18.148042+00:00",
+          "details_collected_at": "2026-12-25T01:43:28.835104+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34341,7 +34341,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34420,7 +34420,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:56.842266+00:00",
+          "collected_at": "2026-12-25T01:45:06.657413+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34438,7 +34438,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:20.167098+00:00",
+          "details_collected_at": "2026-12-25T01:43:29.791426+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34450,7 +34450,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34537,7 +34537,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34555,7 +34555,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:22.164083+00:00",
+          "details_collected_at": "2026-12-25T01:43:31.791572+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34567,7 +34567,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34662,7 +34662,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -34680,7 +34680,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:39.998984+00:00",
+          "details_collected_at": "2026-12-25T01:43:30.838706+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34692,7 +34692,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34767,7 +34767,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:54.838768+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34785,7 +34785,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:22.992127+00:00",
+          "details_collected_at": "2026-12-25T01:43:32.832449+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34797,7 +34797,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34872,7 +34872,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:04.654622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34890,7 +34890,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:26.129735+00:00",
+          "details_collected_at": "2026-12-25T01:43:33.780375+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -34902,7 +34902,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -34981,7 +34981,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:56.842266+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -34999,7 +34999,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:24.121955+00:00",
+          "details_collected_at": "2026-12-25T01:43:34.821301+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35011,7 +35011,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35086,7 +35086,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:55.835099+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -35104,7 +35104,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:24.972764+00:00",
+          "details_collected_at": "2026-12-25T01:43:36.825784+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35116,7 +35116,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35191,7 +35191,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:02.647152+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -35209,7 +35209,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:26.997863+00:00",
+          "details_collected_at": "2026-12-25T01:43:37.797994+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35221,7 +35221,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35312,7 +35312,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:04.654622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -35330,7 +35330,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:28.149815+00:00",
+          "details_collected_at": "2026-12-25T01:43:58.798070+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35342,7 +35342,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35425,7 +35425,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -35443,7 +35443,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:28.998012+00:00",
+          "details_collected_at": "2026-12-25T01:43:38.838077+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35455,7 +35455,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35538,7 +35538,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -35556,7 +35556,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:30.142121+00:00",
+          "details_collected_at": "2026-12-25T01:43:40.821833+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35568,7 +35568,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35639,7 +35639,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -35657,7 +35657,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:35.168109+00:00",
+          "details_collected_at": "2026-12-25T01:43:39.799108+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35669,7 +35669,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35748,7 +35748,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:56.842266+00:00",
+          "collected_at": "2026-12-25T01:45:04.654622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -35766,7 +35766,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:30.999416+00:00",
+          "details_collected_at": "2026-12-25T01:43:41.792541+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35778,7 +35778,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35869,7 +35869,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:06.657413+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -35887,7 +35887,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:32.146743+00:00",
+          "details_collected_at": "2026-12-25T01:43:42.829340+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -35899,7 +35899,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -35978,7 +35978,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -35996,7 +35996,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:35.995390+00:00",
+          "details_collected_at": "2026-12-25T01:43:44.791823+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36008,7 +36008,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36083,7 +36083,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:56.842266+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -36101,7 +36101,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:33.086450+00:00",
+          "details_collected_at": "2026-12-25T01:43:43.826872+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36113,7 +36113,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36192,7 +36192,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:53.838013+00:00",
+          "collected_at": "2026-12-25T01:45:06.657413+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -36210,7 +36210,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:33.997428+00:00",
+          "details_collected_at": "2026-12-25T01:43:46.798026+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36222,7 +36222,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36313,7 +36313,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -36331,7 +36331,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:42.999870+00:00",
+          "details_collected_at": "2026-12-25T01:43:45.841718+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36343,7 +36343,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36430,7 +36430,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:03.833069+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -36448,7 +36448,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:37.164952+00:00",
+          "details_collected_at": "2026-12-25T01:43:49.842894+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36460,7 +36460,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36535,7 +36535,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:54.838768+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -36553,7 +36553,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:39.152451+00:00",
+          "details_collected_at": "2026-12-25T01:43:47.841600+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36565,7 +36565,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36648,7 +36648,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -36666,7 +36666,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:38.000298+00:00",
+          "details_collected_at": "2026-12-25T01:43:48.793696+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36678,7 +36678,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36751,7 +36751,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:55.835099+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -36763,7 +36763,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:40.820125+00:00",
+          "details_collected_at": "2026-12-25T01:43:50.664086+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36775,7 +36775,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36854,7 +36854,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -36872,7 +36872,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:42.187337+00:00",
+          "details_collected_at": "2026-12-25T01:43:53.815613+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -36884,7 +36884,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -36975,7 +36975,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:03.833069+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -36993,7 +36993,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:46.161444+00:00",
+          "details_collected_at": "2026-12-25T01:43:51.832299+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -37005,7 +37005,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -37092,7 +37092,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:07.654500+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -37110,7 +37110,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:45.007530+00:00",
+          "details_collected_at": "2026-12-25T01:43:54.870711+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -37122,7 +37122,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -37205,7 +37205,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:57.842840+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -37223,7 +37223,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:44.323208+00:00",
+          "details_collected_at": "2026-12-25T01:43:55.795730+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -37235,7 +37235,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -37254,7 +37254,7 @@
         "round_name": "Round 13 Group Stage Kaizen Valorant Championship Season 1: Division 1",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 1w 4d",
+        "status": "Completed 1w 5d",
         "time": "5:00 PM",
         "date": "Sat, December 12, 2026",
         "source_ids": [
@@ -37310,7 +37310,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:09.651276+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -37328,7 +37328,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:47.080750+00:00",
+          "details_collected_at": "2026-12-25T01:43:57.814883+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -37340,7 +37340,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -37359,7 +37359,7 @@
         "round_name": "Round 14 Group Stage Kaizen Valorant Championship Season 1: Division 1",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 5d 3h",
+        "status": "Completed 5d 7h",
         "time": "1:00 PM",
         "date": "Sat, December 19, 2026",
         "source_ids": [
@@ -37415,7 +37415,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:58.835387+00:00",
+          "collected_at": "2026-12-25T01:45:04.654622+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "0",
@@ -37433,7 +37433,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:49.177460+00:00",
+          "details_collected_at": "2026-12-25T01:43:56.839811+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -37445,7 +37445,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -37464,7 +37464,7 @@
         "round_name": "Round 14 Group Stage Kaizen Valorant Championship Season 1: Division 1",
         "region": "Other",
         "tier": "S-Tier",
-        "status": "Completed 5d 2h",
+        "status": "Completed 5d 6h",
         "time": "2:00 PM",
         "date": "Sat, December 19, 2026",
         "source_ids": [
@@ -37540,7 +37540,7 @@
             }
           ],
           "cached": true,
-          "collected_at": "2026-12-24T21:30:59.861800+00:00",
+          "collected_at": "2026-12-25T01:45:10.658739+00:00",
           "stale": false,
           "live_score": {
             "series_score_a": "1",
@@ -37558,7 +37558,7 @@
             "match_format": "BO1",
             "actual_veto": []
           },
-          "details_collected_at": "2026-12-24T21:29:48.011573+00:00",
+          "details_collected_at": "2026-12-25T01:43:59.845625+00:00",
           "map_pool": [
             "Ascent",
             "Haven",
@@ -37570,7 +37570,7 @@
           "map_pool_info": {
             "event_id": "3128",
             "source": "event:3128",
-            "collected_at": "2026-12-24T21:31:16.956693+00:00",
+            "collected_at": "2026-12-25T01:45:26.712459+00:00",
             "status": "completed",
             "stale": false
           }
@@ -37584,7 +37584,7 @@
     "failures": [
       {
         "kind": "pool",
-        "id": "3181",
+        "id": "3178",
         "reason": "parse_error"
       },
       {
@@ -37594,7 +37594,7 @@
       },
       {
         "kind": "pool",
-        "id": "3178",
+        "id": "3181",
         "reason": "parse_error"
       }
     ],
@@ -37654,7 +37654,7 @@
           "801914",
           "801947"
         ],
-        "collected_at": "2026-12-24T21:26:23.915023+00:00"
+        "collected_at": "2026-12-25T01:40:34.766824+00:00"
       },
       "results:1": {
         "required": true,
@@ -37711,7 +37711,7 @@
           "799376",
           "799375"
         ],
-        "collected_at": "2026-12-24T21:26:24.845732+00:00"
+        "collected_at": "2026-12-25T01:40:35.699362+00:00"
       },
       "results:2": {
         "required": true,
@@ -37768,13 +37768,13 @@
           "798083",
           "794183"
         ],
-        "collected_at": "2026-12-24T21:26:26.062539+00:00"
+        "collected_at": "2026-12-25T01:40:36.924529+00:00"
       },
       "events": {
         "required": false,
         "status": "completed",
         "match_ids": [],
-        "collected_at": "2026-12-24T21:26:26.803687+00:00",
+        "collected_at": "2026-12-25T01:40:37.673233+00:00",
         "event_ids": [
           "3128"
         ]
@@ -37835,19 +37835,19 @@
           "804014",
           "804026"
         ],
-        "collected_at": "2026-12-24T21:26:27.941529+00:00"
+        "collected_at": "2026-12-25T01:40:38.789312+00:00"
       }
     },
     "collection": {
       "status": "partial",
-      "catalog_generation": "14d62c6f16ed41c588126473705f02dc",
-      "started_at": "2026-12-24T21:26:23.685629+00:00",
-      "completed_at": "2026-12-24T21:31:17.945958+00:00",
+      "catalog_generation": "9c2dbf04bd654ea7afec4d75228da9b8",
+      "started_at": "2026-12-25T01:40:34.568540+00:00",
+      "completed_at": "2026-12-25T01:45:28.751178+00:00",
       "budget_exhausted": false,
       "failures": [
         {
           "kind": "pool",
-          "id": "3181",
+          "id": "3178",
           "reason": "parse_error"
         },
         {
@@ -37857,11 +37857,11 @@
         },
         {
           "kind": "pool",
-          "id": "3178",
+          "id": "3181",
           "reason": "parse_error"
         }
       ],
-      "next_retry_at": "2026-12-24T21:46:17.945958+00:00"
+      "next_retry_at": "2026-12-25T02:00:28.751178+00:00"
     }
   },
   "analysis": {
@@ -459958,20 +459958,20 @@
   },
   "collection": {
     "status": "partial",
-    "started_at": "2026-12-24T21:31:29.180774+00:00",
-    "completed_at": "2026-12-24T21:50:08.095327+00:00",
-    "mode": "analysis_only",
+    "started_at": "2026-12-25T01:40:33.506120+00:00",
+    "completed_at": "2026-12-25T01:45:29.920176+00:00",
+    "mode": "catalog_only",
     "previous_catalog_generation": "14d62c6f16ed41c588126473705f02dc",
     "catalog": {
       "status": "partial",
-      "catalog_generation": "14d62c6f16ed41c588126473705f02dc",
-      "started_at": "2026-12-24T21:26:23.685629+00:00",
-      "completed_at": "2026-12-24T21:31:17.945958+00:00",
+      "catalog_generation": "9c2dbf04bd654ea7afec4d75228da9b8",
+      "started_at": "2026-12-25T01:40:34.568540+00:00",
+      "completed_at": "2026-12-25T01:45:28.751178+00:00",
       "budget_exhausted": false,
       "failures": [
         {
           "kind": "pool",
-          "id": "3181",
+          "id": "3178",
           "reason": "parse_error"
         },
         {
@@ -459981,47 +459981,27 @@
         },
         {
           "kind": "pool",
-          "id": "3178",
+          "id": "3181",
           "reason": "parse_error"
         }
       ],
-      "next_retry_at": "2026-12-24T21:46:17.945958+00:00"
+      "next_retry_at": "2026-12-25T02:00:28.751178+00:00"
     },
     "analysis": {
-      "status": "completed",
-      "catalog_generation": "14d62c6f16ed41c588126473705f02dc",
-      "started_at": "2026-12-24T21:31:29.180881+00:00",
-      "completed_at": "2026-12-24T21:50:08.095327+00:00",
+      "status": "skipped",
+      "catalog_generation": "9c2dbf04bd654ea7afec4d75228da9b8",
+      "started_at": null,
+      "completed_at": "2026-12-25T01:45:29.920153+00:00",
       "budget_exhausted": false,
-      "results": {
-        "updated": 71,
-        "failed": 0,
-        "total": 71
-      },
-      "remaining_teams": 0,
-      "analytics": {
-        "teams": 71,
-        "failed_teams": 0,
-        "stored_teams": 398,
-        "pending_teams": 0,
-        "stale_teams": 0
-      },
       "failures": [],
-      "next_retry_at": null
+      "reason": "catalog_only"
     },
-    "results": {
-      "updated": 71,
-      "failed": 0,
-      "total": 71
-    },
-    "budget_exhausted": false,
-    "remaining_teams": 0,
     "analytics": {
       "teams": 71,
       "failed_teams": 0,
       "stored_teams": 398,
       "pending_teams": 0,
-      "stale_teams": 0
+      "stale_teams": 71
     }
   }
 }
